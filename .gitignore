@@ -1,0 +1,29 @@
+# Entorno virtual
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Dataset
+data/*
+!data/.gitkeep
+
+# Modelos entrenados
+*.keras
+*.h5
+
+# Credenciales
+.env
+kaggle.json
+
+# Archivos temporales
+*.zip
+.DS_Store
+Thumbs.db
+
+# Enunciado de la práctica
+Tarea de los taxis de NY.pdf
