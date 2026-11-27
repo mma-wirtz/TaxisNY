@@ -40,7 +40,9 @@ python -m ipykernel install --user --name taxis-ny --display-name "Python (Taxis
 - [x] Descarga y carga del dataset
 - [x] Análisis de valores nulos
 - [x] Limpieza y preparación de los datos
-- [ ] Análisis de categorías y frecuencias
+- [x] Análisis de categorías y frecuencias
+- [x] División en entrenamiento, validación y prueba
+- [x] Agrupación de categorías poco frecuentes
 - [ ] Codificación mediante embeddings
 - [ ] Reducción de dimensionalidad mediante PCA
 - [ ] Estudio de categorías y conclusiones
