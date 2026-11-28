@@ -24,15 +24,28 @@ Por motivos de tamaño, el dataset no está incluido en el repositorio. Para eje
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- TensorFlow
+- Keras
+- uv
 
 ## Instalación
 
+El proyecto utiliza Python 3.12 y TensorFlow 2.21.0.
+
+Para gestionar la versión de Python y el entorno virtual, utilizo `uv`.
+
 ```bash
-python3 -m venv .venv
+uv python install 3.12
+uv venv --python 3.12 .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+uv pip install -r requirements.txt
 python -m ipykernel install --user --name taxis-ny --display-name "Python (Taxis NY)"
 ```
+
+Una vez instalado el entorno, es necesario seleccionar su kernel en VS Code y ejecutar el notebook `taxis_ny.ipynb`.
+
+El archivo `sample.csv` debe estar ubicado en la carpeta `data/`.
+
 
 ## Estado del proyecto
 
