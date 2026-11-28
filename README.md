@@ -56,6 +56,6 @@ El archivo `sample.csv` debe estar ubicado en la carpeta `data/`.
 - [x] Análisis de categorías y frecuencias
 - [x] División en entrenamiento, validación y prueba
 - [x] Agrupación de categorías poco frecuentes
-- [ ] Codificación mediante embeddings
+- [x] Codificación mediante embeddings
 - [ ] Reducción de dimensionalidad mediante PCA
 - [ ] Estudio de categorías y conclusiones
